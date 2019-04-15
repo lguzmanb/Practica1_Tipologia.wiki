@@ -5,13 +5,11 @@ Aquesta és una pràctica realitzada per a l'assignatura de Tipologia i cicle de
 
 Components del grup: 
 
-- Daniel Curulla Ferre (dcurulla@uoc.edu)
 - Laura Guzman Boy (lguzman@uoc.edu)
-
 
 
 Descripció dels fitxers:
 
-- Document "Respostes": Document pdf amb les respostes a les preguntes i els noms dels components del grup.
-- Fitxer "Python": codi Pyhton generat per obtenir les dades.
-- Fitxer csv "cadires_ikea": Fitxer que conté les dades extretes.
+- Document "Respostes.pdf": Document pdf amb les respostes a les preguntes.
+- Fitxer "codi_ikea_5.ipynb": codi Pyhton generat per obtenir les dades, última versió (v.5).
+- Fitxer "cadires_ikea.csv": Fitxer .csv creat a partir del "codi_ikea" que conté les dades extretes.
